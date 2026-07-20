@@ -1,0 +1,12 @@
+train: ../train/images
+val: ../valid/images
+
+nc: 1
+names: ['Wrestler']
+
+roboflow:
+  workspace: dereks-workspace-1vscw
+  project: wrestler-identification
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/dereks-workspace-1vscw/wrestler-identification/dataset/dataset
